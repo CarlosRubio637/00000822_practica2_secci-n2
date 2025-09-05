@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: system-ui, Arial, sans-serif;
+}
+
+body {
+    color: #0f172a;
+    background: #f8fafc;
+}
+
+
+.site-header,
+.site-footer {
+    background: #0ea5e9;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+
+.site-nav {
+    display: flex;
+    gap: .75rem;
+    flex-wrap: wrap;
+    padding: .75rem 1rem;
+    background: #e2e8f0;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.site-nav a {
+    text-decoration: none;
+    color: #0f172a;
+    padding: .25rem .5rem;
+}
+
+.site-nav a:hover {
+    background: #cbd5e1;
+    border-radius: .375rem;
+}
+
+
+.layout-flex {
+    display: flex;
+    gap: 1rem;
+    align-items: stretch;
+    padding: 1rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+.contenido {
+    flex: 1 1 640px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: .75rem;
+    padding: 1rem;
+}
+
+
+.sidebar {
+    flex: 0 0 280px;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: .75rem;
+    padding: 1rem;
+}
+
+
+.tarjetas {
+    display: flex;
+    gap: .75rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.card {
+    flex: 1 1 220px;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: .75rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+
+@media (max-width: 860px) {
+    .layout-flex {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        order: -1;
+    }
+}

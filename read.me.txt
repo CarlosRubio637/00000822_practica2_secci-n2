@@ -1,0 +1,4 @@
+Actualice la página en su navegador y pregúntese ¿Hay cambios en la visualización del sitio web? Porqué se
+dan estos cambios entre tan pocas líneas de diseño CSS.
+
+Sí, hay cambios visibles. Pocas reglas CSS pueden producir grandes cambios porque alteran la forma en que el navegador calcula el tamaño y la posición de cada caja en la página.
